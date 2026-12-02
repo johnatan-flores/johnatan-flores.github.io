@@ -8,6 +8,13 @@
 <meta property="og:title" content="Johnatan Flores | Portfólio">
 <meta property="og:description" content="Desenvolvedor full stack: dados, automação, aplicações web e educação em tecnologia.">
 <meta property="og:type" content="website">
+<meta property="og:url" content="https://johnatan-flores.github.io/">
+<meta property="og:image" content="https://johnatan-flores.github.io/img/og-capa.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="pt_BR">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://johnatan-flores.github.io/">
 <meta name="theme-color" content="#0A0814">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 rx=%2220%22 fill=%22%230A0814%22/><text x=%2250%22 y=%2266%22 font-size=%2244%22 font-family=%22monospace%22 font-weight=%22700%22 fill=%22%23A855F7%22 text-anchor=%22middle%22>JF</text></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -126,6 +133,7 @@ section.bloco { padding-block: clamp(4.5rem, 10vw, 7.5rem); }
 .card.destaque h3 { font-size: clamp(1.6rem, 3vw, 2.1rem); }
 .card.destaque .tela { border-radius: 10px; overflow: hidden; border: 1px solid rgba(255,255,255,0.08); background: var(--superficie-2); align-self: center; }
 .card.destaque .tela img { width: 100%; }
+.card.destaque .tela video { width: 100%; display: block; }
 .card.destaque .tela.par { display: flex; gap: 0.75rem; padding: 1rem 1rem 0; max-height: 400px; align-items: flex-start; background: linear-gradient(160deg, rgba(124,58,237,0.35), rgba(232,121,249,0.15)); }
 .card.destaque .tela.par img { width: 50%; border-radius: 10px 10px 0 0; }
 .card.destaque .tela.par img + img { margin-top: 2rem; }
@@ -258,7 +266,7 @@ footer .wrap { display: flex; justify-content: space-between; gap: 1rem; flex-wr
 
       <div class="projetos">
         <article class="card destaque">
-          <div class="tela"><img src="img/dashboard.png" alt="Dashboard operacional da plataforma de monitoramento de e-commerce" loading="lazy"></div>
+          <div class="tela"><img src="img/dashboard.webp" alt="Dashboard operacional da plataforma de monitoramento de e-commerce" loading="lazy"></div>
           <div class="info">
             <p class="meta"><b>01</b>Databricks · Delta Lake · SQL · Python</p>
             <h3>Plataforma de Monitoramento de E&#8209;commerce</h3>
@@ -269,15 +277,15 @@ footer .wrap { display: flex; justify-content: space-between; gap: 1rem; flex-wr
               <div><b>3</b><span>camadas</span></div>
             </div>
             <div class="links">
-              <a href="https://github.com/johnatan-flores-target/varejo-data-platform" target="_blank" rel="noopener">Ver no GitHub <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 3H3v10h10v-3M9 3h4v4M13 3L7 9"/></svg></a>
+              <a href="https://github.com/johnatan-flores/varejo-data-platform" target="_blank" rel="noopener">Ver no GitHub <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 3H3v10h10v-3M9 3h4v4M13 3L7 9"/></svg></a>
             </div>
           </div>
         </article>
 
         <article class="card destaque inverte">
           <div class="tela par">
-            <img src="https://raw.githubusercontent.com/johnatantech/rateio/main/docs/app-acertos-celular.png" alt="Tela de acertos do Rateio, com o QR Code do Pix de cada transferência" loading="lazy">
-            <img src="https://raw.githubusercontent.com/johnatantech/rateio/main/docs/app-nova-despesa-celular.png" alt="Tela de nova despesa do Rateio, com conferência da divisão ao vivo" loading="lazy">
+            <img src="https://raw.githubusercontent.com/johnatan-flores/rateio/main/docs/app-acertos-celular.png" alt="Tela de acertos do Rateio, com o QR Code do Pix de cada transferência" loading="lazy">
+            <img src="https://raw.githubusercontent.com/johnatan-flores/rateio/main/docs/app-nova-despesa-celular.png" alt="Tela de nova despesa do Rateio, com conferência da divisão ao vivo" loading="lazy">
           </div>
           <div class="info">
             <p class="meta"><b>02</b>.NET · Angular · EF Core · PostgreSQL</p>
@@ -290,13 +298,13 @@ footer .wrap { display: flex; justify-content: space-between; gap: 1rem; flex-wr
             </div>
             <div class="links">
               <a href="https://rateioweb.vercel.app" target="_blank" rel="noopener">Abrir o app <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 3H3v10h10v-3M9 3h4v4M13 3L7 9"/></svg></a>
-              <a href="https://github.com/johnatan-flores-target/rateio" target="_blank" rel="noopener">Ver no GitHub <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 3H3v10h10v-3M9 3h4v4M13 3L7 9"/></svg></a>
+              <a href="https://github.com/johnatan-flores/rateio" target="_blank" rel="noopener">Ver no GitHub <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 3H3v10h10v-3M9 3h4v4M13 3L7 9"/></svg></a>
             </div>
           </div>
         </article>
 
         <article class="card destaque">
-          <div class="tela"><img src="img/loja-virtual.png" alt="Vitrine da Loja Virtual com catálogo, filtros e carrinho" loading="lazy" onerror="this.parentElement.remove()"></div>
+          <div class="tela"><img src="img/loja-virtual.webp" alt="Vitrine da Loja Virtual com catálogo, filtros e carrinho" loading="lazy" onerror="this.parentElement.remove()"></div>
           <div class="info">
             <p class="meta"><b>03</b>.NET 10 · Angular · PostgreSQL · Docker</p>
             <h3>Loja Virtual</h3>
@@ -308,13 +316,13 @@ footer .wrap { display: flex; justify-content: space-between; gap: 1rem; flex-wr
             </div>
             <div class="links">
               <a href="https://loja-virtual-5nz4.onrender.com" target="_blank" rel="noopener">Abrir a loja <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 3H3v10h10v-3M9 3h4v4M13 3L7 9"/></svg></a>
-              <a href="https://github.com/johnatan-flores-target/loja-virtual" target="_blank" rel="noopener">Ver no GitHub <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 3H3v10h10v-3M9 3h4v4M13 3L7 9"/></svg></a>
+              <a href="https://github.com/johnatan-flores/loja-virtual" target="_blank" rel="noopener">Ver no GitHub <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 3H3v10h10v-3M9 3h4v4M13 3L7 9"/></svg></a>
             </div>
           </div>
         </article>
 
         <article class="card destaque inverte">
-          <div class="tela"><img src="img/robo-onboarding.gif" alt="Robô de Onboarding entrando no portal corporativo e preenchendo o cadastro de cada admissão sozinho" loading="lazy" onerror="this.parentElement.remove()"></div>
+          <div class="tela"><video src="img/robo-onboarding.mp4" poster="img/robo-onboarding-capa.webp" autoplay muted loop playsinline preload="metadata" aria-label="Robô de Onboarding entrando no portal corporativo e preenchendo o cadastro de cada admissão sozinho"></video></div>
           <div class="info">
             <p class="meta"><b>04</b>Python · Playwright · FastAPI · SQLite</p>
             <h3>Robô de Onboarding</h3>
@@ -325,77 +333,77 @@ footer .wrap { display: flex; justify-content: space-between; gap: 1rem; flex-wr
               <div><b>0</b><span>senhas gravadas</span></div>
             </div>
             <div class="links">
-              <a href="https://codespaces.new/johnatantech/robo-onboarding" target="_blank" rel="noopener">Rodar no Codespaces <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 3H3v10h10v-3M9 3h4v4M13 3L7 9"/></svg></a>
-              <a href="https://github.com/johnatan-flores-target/robo-onboarding" target="_blank" rel="noopener">Ver no GitHub <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 3H3v10h10v-3M9 3h4v4M13 3L7 9"/></svg></a>
+              <a href="https://codespaces.new/johnatan-flores/robo-onboarding" target="_blank" rel="noopener">Rodar no Codespaces <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 3H3v10h10v-3M9 3h4v4M13 3L7 9"/></svg></a>
+              <a href="https://github.com/johnatan-flores/robo-onboarding" target="_blank" rel="noopener">Ver no GitHub <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 3H3v10h10v-3M9 3h4v4M13 3L7 9"/></svg></a>
             </div>
           </div>
         </article>
 
         <article class="card">
-          <div class="miniatura"><img src="img/recomendador-filmes.png" alt="App do Recomendador de Filmes comparando as recomendações dos modelos" loading="lazy" onerror="this.parentElement.remove()"></div>
+          <div class="miniatura"><img src="img/recomendador-filmes.webp" alt="App do Recomendador de Filmes comparando as recomendações dos modelos" loading="lazy" onerror="this.parentElement.remove()"></div>
           <p class="meta"><b>05</b>Python · Machine Learning · Streamlit</p>
           <h3>Recomendador de Filmes</h3>
           <p>Testa quatro jeitos de recomendar filmes: os mais populares, filmes parecidos, “quem gostou deste também gostou daquele” e um modelo de machine learning (SVD). Com 100 mil avaliações reais e testes estatísticos, só o SVD superou de verdade a lista dos mais populares, com recomendações 73% melhores.</p>
           <div class="links">
             <a href="https://recomendador-filmes-jf.streamlit.app" target="_blank" rel="noopener">Abrir o app <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 3H3v10h10v-3M9 3h4v4M13 3L7 9"/></svg></a>
-            <a href="https://github.com/johnatan-flores-target/recomendador-filmes" target="_blank" rel="noopener">Ver no GitHub <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 3H3v10h10v-3M9 3h4v4M13 3L7 9"/></svg></a>
+            <a href="https://github.com/johnatan-flores/recomendador-filmes" target="_blank" rel="noopener">Ver no GitHub <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 3H3v10h10v-3M9 3h4v4M13 3L7 9"/></svg></a>
           </div>
         </article>
 
         <article class="card">
-          <div class="miniatura"><img src="https://raw.githubusercontent.com/johnatantech/DataCleaner/main/docs/painel.png" alt="Painel do DataCleaner" loading="lazy" onerror="this.parentElement.remove()"></div>
+          <div class="miniatura"><img src="https://raw.githubusercontent.com/johnatan-flores/DataCleaner/main/docs/painel.png" alt="Painel do DataCleaner" loading="lazy" onerror="this.parentElement.remove()"></div>
           <p class="meta"><b>06</b>Python · Pandas · Streamlit</p>
           <h3>DataCleaner</h3>
           <p>Limpa e valida cadastros de Excel ou CSV (CPF, CNPJ alfanumérico, CEP, telefone e e-mail) e separa válidos de inválidos com a linha de origem e o motivo de cada recusa.</p>
           <div class="links">
             <a href="https://datacleaner-johnatan.streamlit.app" target="_blank" rel="noopener">Abrir o app <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 3H3v10h10v-3M9 3h4v4M13 3L7 9"/></svg></a>
-            <a href="https://github.com/johnatan-flores-target/DataCleaner" target="_blank" rel="noopener">Ver no GitHub <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 3H3v10h10v-3M9 3h4v4M13 3L7 9"/></svg></a>
+            <a href="https://github.com/johnatan-flores/DataCleaner" target="_blank" rel="noopener">Ver no GitHub <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 3H3v10h10v-3M9 3h4v4M13 3L7 9"/></svg></a>
           </div>
         </article>
 
         <article class="card">
-          <div class="miniatura"><img src="https://raw.githubusercontent.com/johnatantech/WEBFLOW-AUTOMATION/main/docs/painel.png" alt="Painel do WebFlow Automation" loading="lazy" onerror="this.parentElement.remove()"></div>
+          <div class="miniatura"><img src="https://raw.githubusercontent.com/johnatan-flores/WEBFLOW-AUTOMATION/main/docs/painel.png" alt="Painel do WebFlow Automation" loading="lazy" onerror="this.parentElement.remove()"></div>
           <p class="meta"><b>07</b>Python · Playwright · Tkinter</p>
           <h3>WebFlow Automation</h3>
           <p>Robô de RPA com painel de controle: execução por etapas, cancelamento imediato, print como evidência de falha e credenciais fora do código, em .env.</p>
           <div class="links">
-            <a href="https://github.com/johnatan-flores-target/WEBFLOW-AUTOMATION" target="_blank" rel="noopener">Ver no GitHub <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 3H3v10h10v-3M9 3h4v4M13 3L7 9"/></svg></a>
+            <a href="https://github.com/johnatan-flores/WEBFLOW-AUTOMATION" target="_blank" rel="noopener">Ver no GitHub <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 3H3v10h10v-3M9 3h4v4M13 3L7 9"/></svg></a>
           </div>
         </article>
 
         <article class="card">
-          <div class="miniatura"><img src="img/receitas.png" alt="Tela do app Receitas por ingredientes" loading="lazy" onerror="this.parentElement.remove()"></div>
+          <div class="miniatura"><img src="img/receitas.webp" alt="Tela do app Receitas por ingredientes" loading="lazy" onerror="this.parentElement.remove()"></div>
           <p class="meta"><b>08</b>.NET 10 · React · TypeScript</p>
           <h3>Receitas por ingredientes</h3>
           <p>Informe o que tem na geladeira e veja receitas ranqueadas pelo que você já tem e pelo que falta, com modo de preparo traduzido.</p>
           <div class="links">
             <a href="https://receitas-app-eta.vercel.app" target="_blank" rel="noopener">Abrir o app <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 3H3v10h10v-3M9 3h4v4M13 3L7 9"/></svg></a>
-            <a href="https://github.com/johnatan-flores-target/receitas-app" target="_blank" rel="noopener">Ver no GitHub <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 3H3v10h10v-3M9 3h4v4M13 3L7 9"/></svg></a>
+            <a href="https://github.com/johnatan-flores/receitas-app" target="_blank" rel="noopener">Ver no GitHub <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 3H3v10h10v-3M9 3h4v4M13 3L7 9"/></svg></a>
           </div>
         </article>
 
         <article class="card">
-          <div class="miniatura"><img src="img/dashboard.jpg" alt="Tela do Dashboard de esportes" loading="lazy" onerror="this.parentElement.remove()"></div>
+          <div class="miniatura"><img src="img/dashboard-esportes.webp" alt="Tela do Dashboard de esportes" loading="lazy" onerror="this.parentElement.remove()"></div>
           <p class="meta"><b>09</b>JavaScript · Vercel · APIs</p>
           <h3>Dashboard de esportes</h3>
           <p>Painel com dados reais do Brasileirão Série A e da Premier League: tabela com as zonas do campeonato, jogos em andamento, resultados por rodada, próximos jogos, artilharia e assistências. O token da API fica protegido numa função serverless.</p>
           <div class="links">
             <a href="https://dashboard-brasileirao-painel.vercel.app" target="_blank" rel="noopener">Abrir o painel <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 3H3v10h10v-3M9 3h4v4M13 3L7 9"/></svg></a>
-            <a href="https://github.com/johnatan-flores-target/dashboard-esportes" target="_blank" rel="noopener">Ver no GitHub <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 3H3v10h10v-3M9 3h4v4M13 3L7 9"/></svg></a>
+            <a href="https://github.com/johnatan-flores/dashboard-esportes" target="_blank" rel="noopener">Ver no GitHub <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 3H3v10h10v-3M9 3h4v4M13 3L7 9"/></svg></a>
           </div>
         </article>
         <article class="card">
-          <div class="miniatura"><img src="img/kaminari-sushi.png" alt="Página inicial do site Kaminari Sushi" loading="lazy" onerror="this.parentElement.remove()"></div>
+          <div class="miniatura"><img src="img/kaminari-sushi.webp" alt="Página inicial do site Kaminari Sushi" loading="lazy" onerror="this.parentElement.remove()"></div>
           <p class="meta"><b>10</b>HTML · CSS · Azure Static Web Apps</p>
           <h3>Kaminari Sushi</h3>
           <p>Site de uma página para um rodízio japonês fictício, em HTML e CSS puros: layout responsivo até 360 px, identidade visual japonesa, acessibilidade por teclado e deploy contínuo com preview a cada Pull Request.</p>
           <div class="links">
-            <a href="https://johnatantech.github.io/kaminari-sushi/" target="_blank" rel="noopener">Abrir o site <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 3H3v10h10v-3M9 3h4v4M13 3L7 9"/></svg></a>
-            <a href="https://github.com/johnatan-flores-target/kaminari-sushi" target="_blank" rel="noopener">Ver no GitHub <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 3H3v10h10v-3M9 3h4v4M13 3L7 9"/></svg></a>
+            <a href="https://johnatan-flores.github.io/kaminari-sushi/" target="_blank" rel="noopener">Abrir o site <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 3H3v10h10v-3M9 3h4v4M13 3L7 9"/></svg></a>
+            <a href="https://github.com/johnatan-flores/kaminari-sushi" target="_blank" rel="noopener">Ver no GitHub <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 3H3v10h10v-3M9 3h4v4M13 3L7 9"/></svg></a>
           </div>
         </article>
       </div>
-      <p class="nota">Todos os repositórios em <a href="https://github.com/johnatan-flores-target" target="_blank" rel="noopener">github.com/johnatan-flores-target</a></p>
+      <p class="nota">Todos os repositórios em <a href="https://github.com/johnatan-flores" target="_blank" rel="noopener">github.com/johnatan-flores</a></p>
     </div>
   </section>
 
@@ -507,7 +515,7 @@ footer .wrap { display: flex; justify-content: space-between; gap: 1rem; flex-wr
         <p class="sub">Para projetos, treinamentos, aulas particulares ou só para trocar uma ideia sobre dados e automação, o caminho mais rápido é pelo LinkedIn.</p>
         <div class="cta">
           <a class="btn main" href="https://www.linkedin.com/in/johnatan-flores-67595a221" target="_blank" rel="noopener">Falar no LinkedIn</a>
-          <a class="btn" href="https://github.com/johnatan-flores-target" target="_blank" rel="noopener">GitHub</a>
+          <a class="btn" href="https://github.com/johnatan-flores" target="_blank" rel="noopener">GitHub</a>
           <a class="btn" href="curriculo.pdf" download>Baixar currículo</a>
         </div>
       </div>
